@@ -1,0 +1,14 @@
+#!/bin/sh
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t devtmpfs devtmpfs /dev
+mount -a
+mkdir -p /var/log /var/run /run/lock
+echo ""
+echo "==========================================="
+echo " NanoPi NEO Plus2 -- SquashFS + ext4"
+echo "==========================================="
+# Run all SysV-style service scripts
+for script in /etc/init.d/S??*; do
+    [ -x "$script" ] && "$script" start
+done

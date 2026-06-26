@@ -1,0 +1,40 @@
+# Compiled kernel and bootloader binaries
+*.bin
+*.img
+*.squashfs
+
+# Kernel build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.tmp_versions/
+Module.symvers
+modules.builtin
+modules.builtin.modinfo
+
+# Build directories
+build/
+_build/
+
+# Compressed archives
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.cpio.gz
+*.cpio
+
+# Editor / OS artifacts
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Large source trees (clone from upstream instead)
+linux/
+u-boot/
+trusted-firmware-a/
+busybox*/
