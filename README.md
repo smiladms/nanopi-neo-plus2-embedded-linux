@@ -1,5 +1,5 @@
 # Embedded Linux from Scratch — NanoPi NEO Plus2
-
+![NanoPi NEO Plus2 Board](images/board.jpg)
 A complete embedded Linux system built entirely from source on real hardware, layer by layer. No Buildroot, no Yocto — every component compiled and configured manually.
 
 ## Hardware
